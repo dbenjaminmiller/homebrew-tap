@@ -1,8 +1,8 @@
 class Autodewarp < Formula
   desc "Automatic page dewarping software"
   homepage "https://github.com/dbenjaminmiller/dewarper"
-  url "https://github.com/dbenjaminmiller/dewarper/archive/refs/tags/v1.1.1.tar.gz"
-  sha256 "243998e9f951e4b2993c95704fdc9988a0e0fcfb8891eae1881419dbf1941e46"
+  url "https://github.com/dbenjaminmiller/dewarper/archive/refs/tags/v1.1.2.tar.gz"
+  sha256 "9185b20665cbe2297dac34929d64cf9891584d9f1c892d540136c419b81bcecd"
   license "0BSD"
 
   depends_on "cmake" => :build
