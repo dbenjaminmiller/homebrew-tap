@@ -1,6 +1,6 @@
 cask "dewarper" do
-  version "1.1.0"
-  sha256 "3430f1239a00e1f43f2a3b6c9fe842f41bc3ee288089574ebd018d756779a8b0"
+  version "1.1.1"
+  sha256 "35e6ded1d4ef5ed823fda726542d0bba2da342a683c625aa0170e014f6e0a7d8"
 
   url "https://github.com/dbenjaminmiller/dewarper/releases/download/v#{version}/dewarper-#{version}-macos-universal.zip"
   name "Dewarper"
